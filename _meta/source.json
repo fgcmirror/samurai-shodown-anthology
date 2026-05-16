@@ -1,0 +1,18 @@
+{
+  "slug": "samurai-shodown-anthology",
+  "title": "Samurai Shodown Anthology",
+  "category": "official-game",
+  "original_url": "https://game.snk-corp.co.jp/official/samurai_6ban/",
+  "original_host": "game.snk-corp.co.jp",
+  "original_scope": "/official/samurai_6ban/",
+  "capture_mode": "live",
+  "primary_snapshot": null,
+  "primary_snapshot_url": null,
+  "live_fetched_at": "2026-05-16T06:33:16.523498Z",
+  "complementary_snapshots": [],
+  "missing_assets": [],
+  "captured_at": "2026-05-16T06:33:16.523609Z",
+  "tool": "wget",
+  "scope_notes": "",
+  "notes": ""
+}

@@ -1,0 +1,49 @@
+2026-05-16 03:34:43 URL:http://localhost:61521/ [3959/3959] -> "localhost:61521/index.html.tmp.tmp" [1]
+http://localhost:61521/robots.txt:
+2026-05-16 03:34:43 ERROR 404: File not found.
+2026-05-16 03:34:43 URL:http://localhost:61521/common.css [1994/1994] -> "localhost:61521/common.css.tmp.tmp" [1]
+2026-05-16 03:34:43 URL: http://localhost:61521/common.js 200 OK
+unlink: No such file or directory
+2026-05-16 03:34:43 URL: http://localhost:61521/img/logo_ps2.gif 200 OK
+unlink: No such file or directory
+2026-05-16 03:34:43 URL: http://localhost:61521/img/logo_wii.gif 200 OK
+unlink: No such file or directory
+2026-05-16 03:34:43 URL: http://localhost:61521/img/p_header.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 03:34:43 URL: http://localhost:61521/img/title_syuroku.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 03:34:43 URL: http://localhost:61521/img/p_syuroku01.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 03:34:43 URL: http://localhost:61521/img/p_syuroku02.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 03:34:43 URL: http://localhost:61521/img/p_syuroku03.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 03:34:43 URL: http://localhost:61521/img/p_syuroku04.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 03:34:43 URL: http://localhost:61521/img/p_syuroku05.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 03:34:43 URL: http://localhost:61521/img/p_syuroku06.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 03:34:43 URL: http://localhost:61521/img/title_voice.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 03:34:43 URL: http://localhost:61521/img/t_voice.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 03:34:43 URL: http://localhost:61521/img/p_ver_ps2.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 03:34:43 URL: http://localhost:61521/img/p_ver_wii.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 03:34:43 URL: http://localhost:61521/img/t_footertable.gif 200 OK
+unlink: No such file or directory
+2026-05-16 03:34:43 URL: http://localhost:61521/img/logo_snk.gif 200 OK
+unlink: No such file or directory
+2026-05-16 03:34:43 URL: http://localhost:61521/img/t_copyright.gif 200 OK
+unlink: No such file or directory
+2026-05-16 03:34:43 URL: http://localhost:61521/img/b_game.gif 200 OK
+unlink: No such file or directory
+2026-05-16 03:34:43 URL: http://localhost:61521/img/parts_dot01.gif 200 OK
+unlink: No such file or directory
+Found no broken links.
+
+FINISHED --2026-05-16 03:34:43--
+Total wall clock time: 0.02s
+Downloaded: 2 files, 5.8K in 0s (270 MB/s)
